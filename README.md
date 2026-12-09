@@ -16,6 +16,7 @@
 | 分区 | 内容 | 去哪看 |
 | :--- | :--- | :--- |
 | **项目** | 自己 DIY 的嵌入式小东西：原理图、代码、调试过程 | [stm32n6-yolo](https://github.com/IamleInGit/stm32n6-yolo) 🚧 |
+| **基础** | 嵌入式知识回顾：总线、外设、RTOS、C 语言 | [embedded-notes](https://github.com/IamleInGit/embedded-notes) 🚧 |
 | **读书** | 技术书与杂书的读书笔记、读后感 | [essays](https://github.com/IamleInGit/essays) |
 | **随笔** | 工作经验、调试思路、一些还不成熟的思考 | [essays](https://github.com/IamleInGit/essays) |
 
@@ -40,6 +41,7 @@ This is where I keep the things I build, the books I read, and the bugs I've fou
 | Section | Contents | Where |
 | :--- | :--- | :--- |
 | **Projects** | Small embedded builds of my own — schematics, code, and the debugging that came with them | [stm32n6-yolo](https://github.com/IamleInGit/stm32n6-yolo) 🚧 |
+| **Fundamentals** | Embedded knowledge review: buses, peripherals, RTOS, C | [embedded-notes](https://github.com/IamleInGit/embedded-notes) 🚧 |
 | **Reading** | Notes and reviews on technical and non-technical books | [essays](https://github.com/IamleInGit/essays) |
 | **Essays** | Work experience, debugging approaches, and thoughts still taking shape | [essays](https://github.com/IamleInGit/essays) |
 
